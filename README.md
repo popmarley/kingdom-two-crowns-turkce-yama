@@ -7,7 +7,7 @@
 Kingdom Two Crowns'un metinlerini Türkçeye çeviren, tek tıkla kurulan hayran yapımı yama
 
 ![Platform](https://img.shields.io/badge/platform-Windows%2064--bit-0078D6)
-![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.0-F2B83B)
+![Sürüm](https://img.shields.io/badge/s%C3%BCr%C3%BCm-1.1-F2B83B)
 ![Oyun](https://img.shields.io/badge/oyun-Steam%20s%C3%BCr%C3%BCm%C3%BC-1b2838)
 
 [**Son sürümü indir**](https://github.com/popmarley/kingdom-two-crowns-turkce-yama/releases/latest)
@@ -34,6 +34,10 @@ Kingdom Two Crowns'un metinlerini Türkçeye çeviren, tek tıkla kurulan hayran
 > Türkçe, dil listesinde **Portekizce (Brezilya)** yerine gelir. Yama kuruluyken o dil kullanılamaz, diğer diller aynen kalır.
 
 Oyun bulunamazsa **Seç** düğmesiyle Kingdom Two Crowns klasörünü göster. Kurulum için diskte yaklaşık 300 MB boş yer gerekir.
+
+## Güncelleme
+
+Yamanın eski sürümü kuruluysa kaldırmana gerek yok. Oyunu kapat, yeni programı aç ve **Yamayı Güncelle** düğmesine bas.
 
 ## Kaldırma
 
@@ -71,10 +75,10 @@ Derlemek için mingw-w64 kurulu bir sistemde `sh derle.sh` komutunu çalıştır
 
 ## Dosya doğrulama
 
-Sürüm 1.0 `KingdomTurkceYama.exe` SHA-256:
+Sürüm 1.1 `KingdomTurkceYama.exe` SHA-256:
 
 ```
-e6522031607458ea65397fa88bc5958e8d14938709afb28f8ec4504310635543
+221df53fb7de2b574a1b1d92ca69eeecb9925383afef6c0301da70308fa3ab72
 ```
 
 ## Yazı tipleri

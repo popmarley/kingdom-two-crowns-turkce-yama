@@ -11,7 +11,7 @@
 #include <shobjidl.h>
 #include <tlhelp32.h>
 using namespace Gdiplus;
-#define SURUM L"1.0"
+#define SURUM L"1.1"
 #define SAYFA L"https://github.com/popmarley/kingdom-two-crowns-turkce-yama"
 #define WM_BITTI (WM_APP+1)
 static HWND win; static int D=96,hot=-1,down=-1,mesgul,tur; static Image*icon; static Tr tr; static Yol klasor; static Durum drm=YOK; static wchar_t yazi[200]; static int renk;
@@ -31,10 +31,10 @@ static void ara(){ wchar_t p[MAX_PATH]; GetModuleFileNameW(0,p,MAX_PATH); for(in
   for(const char*c=(const char*)b.data();(c=strstr(c,"\"path\""));){ c+=6; const char*a=strchr(c,'"'); if(!a)break; std::string t; for(a++;*a&&*a!='"';a++){ if(*a=='\\'&&a[1]=='\\')a++; t+=*a; } wchar_t w[MAX_PATH]; int k=MultiByteToWideChar(CP_UTF8,0,t.c_str(),-1,w,MAX_PATH); if(k&&dene(Yol(w)+o))return; c=a; } }
 static void sec(){ IFileOpenDialog*f=0; if(FAILED(CoCreateInstance(CLSID_FileOpenDialog,0,CLSCTX_ALL,IID_IFileOpenDialog,(void**)&f)))return; DWORD o; f->GetOptions(&o); f->SetOptions(o|FOS_PICKFOLDERS|FOS_FORCEFILESYSTEM); f->SetTitle(L"Kingdom Two Crowns klasörünü seç");
   if(SUCCEEDED(f->Show(win))){ IShellItem*i=0; wchar_t*p=0; if(SUCCEEDED(f->GetResult(&i))){ if(SUCCEEDED(i->GetDisplayName(SIGDN_FILESYSPATH,&p))){ if(dene(p)){mesgul=1;tur=0;} else soyle(L"Bu klasörde oyun bulunamadı.",2); CoTaskMemFree(p); } i->Release(); } } f->Release(); }
-static void durumyaz(){ if(drm==KURULU)soyle(L"Türkçe yama kurulu. Oyunda Dil menüsünden Türkçe'yi seç.",1); else if(drm==KURULU_DEGIL)soyle(L"Oyun bulundu, yama kurulmaya hazır.",0); else if(drm==UYUMSUZ)soyle(L"Oyunun bu sürümü desteklenmiyor. Yamanın yeni sürümüne bak.",2); else soyle(L"Oyun bulunamadı. Klasörü \"Seç\" düğmesiyle göster.",2); }
+static void durumyaz(){ if(drm==KURULU)soyle(L"Türkçe yama kurulu. Oyunda Dil menüsünden Türkçe'yi seç.",1); else if(drm==ESKI)soyle(L"Yamanın eski sürümü kurulu, güncellemeye hazır.",0); else if(drm==KURULU_DEGIL)soyle(L"Oyun bulundu, yama kurulmaya hazır.",0); else if(drm==UYUMSUZ)soyle(L"Oyunun bu sürümü desteklenmiyor. Yamanın yeni sürümüne bak.",2); else soyle(L"Oyun bulunamadı. Klasörü \"Seç\" düğmesiyle göster.",2); }
 static DWORD WINAPI is(LPVOID){ int r=0; if(tur==1)r=kur(klasor,tr); if(tur==2)r=kaldir(klasor,tr); drm=durum(klasor,tr); PostMessageW(win,WM_BITTI,r,0); return 0; }
 static void basla(int t){ if(t&&oyunacik()){soyle(L"Önce oyunu kapat, sonra tekrar dene.",2);return;} mesgul=1; tur=t; soyle(t==1?L"Yama kuruluyor…":t==2?L"Yama kaldırılıyor…":L"Oyun dosyaları kontrol ediliyor…",0); CloseHandle(CreateThread(0,0,is,0,0,0)); }
-static bool acik(int i){ return i==B_LINK||(!mesgul&&(i==B_SEC||(i==B_KUR&&drm==KURULU_DEGIL)||(i==B_KAL&&drm==KURULU))); }
+static bool acik(int i){ return i==B_LINK||(!mesgul&&(i==B_SEC||(i==B_KUR&&(drm==KURULU_DEGIL||drm==ESKI))||(i==B_KAL&&(drm==KURULU||drm==ESKI)))); }
 
 static void rr(GraphicsPath&p,RectF r,float d){ p.AddArc(r.X,r.Y,d,d,180,90);p.AddArc(r.GetRight()-d,r.Y,d,d,270,90);p.AddArc(r.GetRight()-d,r.GetBottom()-d,d,d,0,90);p.AddArc(r.X,r.GetBottom()-d,d,d,90,90);p.CloseFigure(); }
 static void box(Graphics&g,RectF r,float rad,Color f,const Color*ln=0){ GraphicsPath p; rr(p,r,rad*2); SolidBrush b(f); g.FillPath(&b,&p); if(ln){Pen q(*ln,1);g.DrawPath(&q,&p);} }
@@ -46,7 +46,7 @@ static void scene(Graphics&g){
   if(icon)g.DrawImage(icon,RectF(20,20,48,48)); txt(g,L"Kingdom Two Crowns Türkçe Yama",RectF(82,20,360,28),18.5f,1,TX); txt(g,L"Sürüm " SURUM L"  ·  Pop Marley",RectF(82,46,300,20),13,0,DIM);
   box(g,RectF(20,88,420,70),12,CARD,&LINE); txt(g,L"Oyun klasörü",RectF(36,97,200,20),12.5f,0,DIM); Yol k=klasor; size_t q=k.rfind(L"\\KingdomTwoCrowns_Data"); if(q!=Yol::npos)k.resize(q); txt(g,klasor.empty()?L"Bulunamadı":k.c_str(),RectF(36,120,304,24),14,0,TX,0,1); dugme(g,B_SEC,L"Seç",0);
   box(g,RectF(20,170,420,58),12,CARD,&LINE); SolidBrush b(renk==1?GRN:renk==2?RED:DIM); g.FillEllipse(&b,37.f,195.f,8.f,8.f); txt(g,yazi,RectF(56,174,374,50),14,0,TX,0,2);
-  dugme(g,B_KUR,drm==KURULU?L"Kurulu":L"Yamayı Kur",1); dugme(g,B_KAL,L"Kaldır",0);
+  dugme(g,B_KUR,drm==KURULU?L"Kurulu":drm==ESKI?L"Yamayı Güncelle":L"Yamayı Kur",1); dugme(g,B_KAL,L"Kaldır",0);
   Color c=hot==B_LINK?Color(255,160,214,255):Color(255,110,182,240); txt(g,L"github.com/popmarley",R[B_LINK],13.5f,0,c,1); }
 // 4x4 büyük çizip küçültme: her ekranda pürüzsüz yazı ve kenar
 static void paint(HDC dc){ enum{N=4}; RECT rc; GetClientRect(win,&rc); int w=rc.right,h=rc.bottom; if(w<1||h<1)return; std::vector<BYTE> big((size_t)w*N*4*h*N),sm((size_t)w*4*h);
