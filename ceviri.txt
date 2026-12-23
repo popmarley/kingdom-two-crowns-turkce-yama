@@ -1,0 +1,726 @@
+0|Türkçe
+4|Yeniden Başlat
+5|Seçenekler
+6|Kontroller
+7|Ses
+8|Dil
+9|Tam ekran
+10|Öğreticiler
+11|Yakınlaştırma
+12|Bölünmüş
+13|Emeği Geçenler
+14|Emin misin? Tüm ilerleme kaybolacak.
+15|Evet
+16|Hayır
+17|Açık
+18|Kapalı
+19|Tamam
+20|Geri
+21|Devam Et
+22|Kaydet + Çık
+23|Kaydet
+24|Yeni Oyun
+25|Müzik
+26|Arma Seç
+27|Ada kayıt verin bozuk ve silinmesi gerekiyor!
+28|Genel kayıt verin bozuk ve silinmesi gerekiyor!
+29|Tercih kayıt verin bozuk ve silinmesi gerekiyor!
+30|Çok Oyunculu
+31|Çevrimiçi katılıma izin ver
+32|Arkadaşları aç
+33|Oyun ara
+34|Bağlan
+35|Bağlantıyı Kes
+36|Yerel iletişimi etkinleştir
+37|Çevrimiçi katılımı kapatmak mevcut çok oyunculu oturumu sonlandıracak. Emin misin?
+38|Başka bir oyuna katılmak için mevcut oyundan ayrılınsın mı?
+39|Yerel iletişimi açmak çevrimiçi iletişimi kapatacak. Devam edilsin mi?
+40|Yerel Ortak Oyunu Aç
+41|Kayıt başarısız oldu! Bu seferin bundan sonraki kararlılığı garanti edilemez. Nasıl devam etmek istersin?
+42|Yükleme başarısız oldu! Bu adanın kaydı yüklenemedi. Nasıl devam etmek istersin?
+43|Tekrar Dene
+44|Bu Seferi Yeniden Başlat
+45|Bu Adayı Yeniden Başlat
+46|Yine de Devam Et
+47|ORTAK
+48|Ek kontrolcü algılandı - bölünmüş ekran moduna geçilsin mi?
+49|Ek Kablosuz Kontrolcü algılandı - bölünmüş ekran moduna geçilsin mi?
+50|Tek oyunculuda kal
+51|Bölünmüş ekrana geç
+52|Kontrolcü bağlantısı koptu - bölünmüş ekran modu bitirilsin mi?
+53|Bölünmüş ekranda kal
+54|Tek oyunculuya geç
+55|Oyundan çık
+56|Sefer
+57|Meydan Okumadan Ayrıl
+58|BU OYUN MODU İKİ OYUNCU GEREKTİRİR, LÜTFEN AŞAĞIDAKİ SEÇENEKLERDEN BİRİNİ SEÇ.
+59|TAM OYUN
+60|DEMOYU YENİDEN BAŞLAT
+61|OYNADIĞIN İÇİN TEŞEKKÜRLER!
+62|Meydan Okuma Adaları
+63|Seçmek İçin Bas
+64|TEK OYUNCU
+65|ÇOK OYUNCU
+66|Gün:
+67|Emin misin?
+68|Gizlilik Politikası
+69|Çık
+70|İptal
+71|Kayıtları Sil
+72|Çıkış
+73|Oturumu Kapat
+74|Kingdom hesabından çıkış yapılacak, emin misin?
+75|Emin misin?
+76|Hemen Satın Al
+77|Şimdi Çıktı
+78|Norse Lands sende yok. Devam etmek için aşağıdakilerden birini seç
+79|Call Of Olympus sende yok. Devam etmek için aşağıdakilerden birini seç
+80|Pharaoh Lands sende yok. Devam etmek için aşağıdakilerden birini seç
+81|Kayıt Yuvasını Sil
+82|Zorluk
+83|Barışçıl
+84|Kolay
+86|Zor
+87|Lanetli
+88|Barışçıl zorluk
+89|Uzak, huzurlu diyarlar
+90|Başarımlar kapalıdır
+91|Açgözlüler yuvalarını savunur
+92|Uzak, huzurlu diyarlar
+93|Kupalar kapalıdır
+94|Açgözlüler yuvalarını savunur
+95|Uzak, huzurlu diyarlar
+96|Başarımlar kapalıdır
+97|Açgözlüler yuvalarını savunur
+98|Tam Oyunda Mevcut
+99|Koşma / Binek yeteneği
+100|Hareket
+101|Bırakmak için dokun
+102|Ödemek için basılı tut
+103|Hükümdar yeteneği
+104|Kilidi Aç
+105|Kraliyet Gardırobu - Kingdom'ın gelişimini\ndestekleyen özel eşyalar
+106|Parlamaları azalt
+107|Sil
+108|Çevrimiçi
+109|Arkadaş davet et
+110|Yerel
+111|Yerel ortak oyna
+112|Vazgeç
+113|Etkinlik yakında…
+114|Kalan süre:
+115|Özel bir taç kazanmak için görevleri tamamla
+116|Kilitli
+117|Açık
+118|Ödül
+119|Etkinliği bitirdin, tebrikler!
+120|Etkinlik artık mevcut değil
+121|Bulut kayıt girişi
+122|Oyun etkinlikleri
+123|Oyuna dön
+124|HEMEN İSTEK LİSTENE EKLE
+125|• BİR SALTANATTA BİRDEN FAZLA KRALLIĞI YÖNET\n• DAHA FAZLA DİYAR KEŞFET, DAHA FAZLA KİLİT AÇ\n• JAPON ESİNLİ SHOGUN DİYARINA GİR\n• TAM SÜRÜM NINTENDO ESHOP'TA MEVCUT 
+126|• BİR SALTANATTA BİRDEN FAZLA KRALLIĞI YÖNET\n• DAHA FAZLA DİYAR KEŞFET, DAHA FAZLA KİLİT AÇ\n• JAPON ESİNLİ SHOGUN DİYARINA GİR
+127|Hükümdarın Fethi
+128|Kahramanın Destanı
+129|Ev sahibiyle bağlantın koptu. Krallığına dönülüyor...
+130|Uzak ev sahibi aranıyor...
+131|Bağlanılıyor...
+132|Bağlantı Başarısız.
+133|Ev sahibi şu an katılıma uygun değil, sonra tekrar dene
+134|Oturum dolu
+135|İstemci bağlanıyor...
+136|İstemci ve ev sahibi sürümü uyuşmuyor, lütfen oyununu güncelle
+137|Bu ada zamanın içinde kayboldu.\nYeni bir meydan okuma seni bekliyor...
+138|İstemci ve ev sahibi platformu uyuşmuyor
+139|Ev sahibi bekleniyor
+140|Hareketsizlik nedeniyle zaman aşımı
+141|[Yalnız bir [Kral/Kraliçe/Hükümdar] tacı yeni bir diyara taşıyor.../İki Hükümdar tacı yeni bir diyara taşıyor...]
+142|[[Kral/Kraliçe/Hükümdar] yine dayanmaya çalışacak.../Hükümdarlar yine dayanmaya çalışacak...]
+143|[Çoğu başaramadı, bu [Kral/Kraliçe/Hükümdar] daha iyisini yapacak.../Çoğu başaramadı, bu Hükümdarlar daha iyisini yapacak...]
+144|[Taç Yoksa [Kral/Kraliçe/Hükümdar] da Yok/Taç Yoksa Hükümdar da Yok.]
+145|Kaderin arayıcısı, ey talihin Hükümdarı...\nOlimpos Dağı'ndan uğursuz bir çağrı gelir\nTanrıları geri getir, isteklerini yerine getir\nBu diyarları ancak kraliyet kahramanı kurtarır
+146|Bir gölge düşer, altın günü çalmaya\nGüneşin büyük şanı solup gitti bir anda\nKalk, isimsiz taç, parçalananı topla\nKırık tapınağı onar, şafak doğsun yeniden
+147|Taç Yoksa Hükümdar da Yok
+148|Her şey kaybedildi...
+149|Taç Güvende.
+150|Geçit Yoksa Açgözlü de Yok
+151|Kaydediliyor...
+152|Burada dur
+153|Ateş yakmak için basılı tut
+154|Ateş yakmak için herhangi bir yerde aşağı kaydırıp basılı tut
+155|Asker toplamak için para at\n Para bırakmak için dokun
+156|Okçular surları savunur ve para için avlanır\n Yay almak için basılı tut
+157|Okçular surları savunur ve para için avlanır\n Yay almak için herhangi bir yerde aşağı kaydırıp basılı tut
+158|İşçiler sur yapar ve para için ağaç keser\n Çekiç almak için basılı tut
+159|Çekiç almak için herhangi bir yerde aşağı kaydırıp basılı tut
+160|Dörtnala
+161|Dörtnala gitmek için hızlıca kaydır
+162|Surlar geceleri Açgözlüleri dışarıda tutar\n Sur yapmak için basılı tut
+163|Surlar geceleri Açgözlüleri dışarıda tutar\n Sur yapmak için herhangi bir yerde aşağı kaydırıp basılı tut
+164|Bir kişi daha topla
+165|Daha fazla yardıma ihtiyacın olacak\n Bir yay daha almak için basılı tut
+166|Takip et
+167|İnşa Et, Keşfet, Savun, Fethet!
+168|Geçmek için basılı tut
+169|Geçmek için üç kez dokun
+170|Hükümdar krallığı güvence altına aldı.
+171|Yenilgi, kaybın tecrübesi ve yeniden başlamanın gücüdür!
+172|Geçmişi onarmak ve geleceği güvenceye almak için yeni bir saltanat başladı!
+173|Yeteneği kullanmak için bas
+174|Yeteneği kullanmak için iki parmakla yukarı kaydır
+175|Surlar geceleri Açgözlüleri dışarıda tutar\n İşçinin inşaatı bitirmesini bekle
+176|Kampını geliştirmek için genişle\n İşçinin ağacı kesmesini bekle
+177|Okçular Para İçin Avlanacak
+178|Bir İşçinin Çekici almasını bekle
+179|Daha fazla yardıma ihtiyacın olacak\n Bir çekiç daha almak için basılı tut
+180|Krallığının gücünü genişlet ve geliştir
+181|Güçlü bir hükümdara sağlam bir yuva gerekir
+182|Geniş ve müreffeh bir Krallık kur
+183|Savaşa hazırlanmak için Hoplit topla 
+184|Yerleşimini savunmak için Mızrakçı topla
+185|Göklerini savunmak ve büyük düşmanları\nalaşağı etmek için Ciritçi topla
+186|Sapancılar surları savunur ve para için avlanır\nSapan almak için basılı tut
+187|Sapancılar surları savunur ve para için avlanır\nSapan almak için herhangi bir yerde aşağı kaydırıp basılı tut
+188|Daha fazla yardıma ihtiyacın olacak\nBir sapan daha almak için basılı tut
+189|Sapancılar Para İçin Avlanacak
+190|Filon kayboldu\nTersanede yeniden inşa et
+191|Çiftçiler kışın nimetlerini hasat edebilir
+192|Zafer kazanıldı, diyar dimdik ayakta\nBir Hükümdarın mirası, ilham verir herkese
+193|Açgözlüler yok oldu, ama hüzün sarar havayı\nHükümdarımız yapayalnız, çıplak kalmış diyarda
+194|başlamak için
+195|Kontrolcü bağlantısı kesildi
+196|Giriş yapmadan devam edilsin mi? İlerleme kaydedilmeyecek.
+197|Giriş yapmadan devam edilsin mi? İlerleme yerel depolamaya kaydedilecek.
+198|Giriş yapılmadı.
+199|Oyunun bu sürümü beta, yani yayın öncesi bir yazılımdır. Bazı platform ve oyun özellikleri düzgün çalışmayabilir, hatta çökebilir. Oyun içeriği çıkıştan önce değişebilir. \n Destek için Raw Fury Discord sunucusuna başvurabilirsin.
+200|\n\r !"#'()+,-./012345689:;<=>?ABCDEFGHIJKLMNOPQRSTUVWXYZ[\\]abcdefghijklmnopqrstuvwxyz{} ®ÇÖÜâçöüĞğİıŞş’“”•…™�
+201|Genel Kayıt Verisi
+202|Ada Kayıt Verisi
+203|Tercihler
+204|En fazla üç devam eden sefer.
+205|Tek bir ada, tam da hükümdarın bıraktığı gibi.
+206|Belirlediğin tercihler.
+207|Oynanan Gün
+208|Tutulan Okçu
+209|Bulunan Dilenci
+210|Tutulan Çiftçi
+211|Tutulan Şövalye
+212|Tutulan Köylü
+213|Karşılaşılan Trol
+214|Tutulan İşçi
+215|Öldürülen Geyik
+216|Öldürülen Açgözlü
+217|Yok Edilen Geçit
+218|Temizlenen Arazi (metre)
+219|Bedava Sur Yapıldı
+220|Ateş Yakıldı
+221|Dörtnala Gidildi
+222|Yere Para Bırakıldı
+223|Nehre Para Bırakıldı
+224|Yelken Açıldı
+225|Oynanan Oturum
+226|Sefer İlerlemesi
+227|Saltanatlar
+228|Diyarlar
+229|En Büyük
+230|Harcanan Para
+231|Birinci Diyardan En Hızlı Kaçış
+232|İkinci Diyardan En Hızlı Kaçış
+233|Üçüncü Diyardan En Hızlı Kaçış
+234|Dördüncü Diyardan En Hızlı Kaçış
+235|Beşinci Diyardan En Hızlı Kaçış
+236|Giriş Tamamlandı
+237|Alınan Yay
+238|Alınan Çekiç
+239|Yapılan Sur
+240|Tutulan Fırıncı
+241|Tutulan Bankacı
+242|Tutulan Patron
+243|Sahiplenilen Köpek
+244|Toplanan Münzevi
+245|İletişime Geçilen Tüccar
+246|Sahiplenilen Katır
+247|Dost Karakterler
+248|Düşman Karakterler
+249|Toplam Karakter
+250|Karşılaşılan Mürekkep Balığı
+251|Altıncı Diyardan En Hızlı Kaçış
+252|Tutulan Mızrakçı
+253|Toplanan Tüm Para
+254|Açgözlülere Kaybedilen Taç
+255|Açgözlülerin Yenilme Sayısı
+256|Eğitilen Ninja
+257|Çılgına Dönen İşçi
+258|Tutulan Ciritçi
+259|Birinci Yuva
+260|İkinci Yuva
+261|Üçüncü Yuva
+262|Oyna
+263|Yeniden Başlat
+264|Emin misin? Mevcut ilerleme kaybolabilir.
+265|Yeni Oyun
+266|Emin misin? Mevcut ilerleme kaybolabilir.
+267|Emin misin? Mevcut ilerleme kaybolabilir.
+268|Açılan Diyarlar
+269|Tamamlanan Diyarlar
+270|Yelken açıyor
+271|Mağarada
+272|Menüde
+273|Birinci Diyarda hüküm sürüyor, katılınamaz.
+274|İkinci Diyarı keşfediyor, katılınamaz
+275|Üçüncü Diyarı yönetiyor, katılınamaz
+276|Dördüncü Diyarı savunuyor, katılınamaz
+277|Beşinci Diyarı yönetiyor, katılınamaz
+278|Birinci Diyarda hüküm sürüyor, katılınabilir.
+279|İkinci Diyarı keşfediyor, katılınabilir
+280|Üçüncü Diyarı yönetiyor, katılınabilir
+281|Dördüncü Diyarı savunuyor, katılınabilir.
+282|Beşinci Diyarı yönetiyor, katılınabilir.
+283|Birinci Günde
+284|İkinci Günde
+285|Üçüncü Günde
+286|Dördüncü Güne Kadar
+287|Beşinci Güne Kadar
+288|Altıncı Günde
+289|Yedinci Günde
+290|Sekizinci Güne Kadar
+291|Dokuzuncu Günde
+292|Onuncu Güne Kadar
+293|Denizlerin Efendisi
+294|Ben Bir Biniciyim
+295|Arkadaşların varsa hâlâ münzevi sayılır mısın?
+296|KULE BENDE!
+297|Balçıkla oynamak
+298|Havai Fişek
+299|Onların Kurtarıcısı
+300|Güvenli Geçiş
+301|Paskalya Adası
+302|Öğrenci Öğretmen Oldu
+303|Bir Efsanenin Başlangıcı
+304|Hikâyeler Başladı
+305|Şarkılar Yazılacak
+306|Efsaneler Kuşaktan Kuşağa Aktarılacak
+307|Saltanatını Tarihe Mühürledin
+308|Senden Büyük Hükümdar Yoktur
+309|Asla Pes Etmez
+310|Yolculuk Paylaşınca Güzel
+311|GÜÇ BENDE!
+312|Beklentinin Ötesinde
+313|Evsizleri Silahlandır
+314|Pisi Pisi Pisi
+315|Sekiz okçu topladın
+316|Bedava surlar kazandın.
+317|Kampını kurdun.
+318|40 veya daha fazla tavşan avladın.
+319|Hiçbir şey öldürmedin.
+320|Taşıyabileceğinden fazla altının oldu.
+321|Bir dönüm arazi temizledin.
+322|Yeni bir Taç dövdün
+323|Bir Mücevher tuttun
+324|Bir geçidi yok ettin.
+325|6. günden önce yelken aç!
+326|Aynı diyarda 4 farklı bineğe bin
+327|Aynı gemiye 4 münzevi bindir
+328|Tek bir diyarda 20 tane en üst seviye kulem var
+329|Mağaradan tacın sağlam şekilde kaç
+330|Tek bir alev fıçısıyla 20 Açgözlüyü ateşe ver
+331|200 günlük çürümenin ardından bir Diyarı canlandır
+332|5 diyarın hepsinde deniz feneri olsun
+333|Tek bir diyardaki tüm ağaçları kes.
+334|Bir silahtarla bir geçidi yen
+335|Bir diyarda Açgözlüleri yen
+336|İki diyarda Açgözlüleri yen
+337|Üç diyarda Açgözlüleri yen
+338|Dört diyarda Açgözlüleri yen
+339|Beş diyarın hepsinde Açgözlüleri yen
+340|Tek bir saltanatta beş diyarın hepsinden Açgözlüleri yen
+341|Tacını 300 kez geri al
+342|Ortak oyunda 50 kez başka bir diyara yelken aç
+343|Tüm Güç Eşyalarının kilidini aç (Tüm Bulmacaları Çöz)
+344|6 Diyarın hepsinde Açgözlüleri yen
+345|Bir Dilenci Kampını Vatandaş Evine dönüştür
+346|Bir Kedi Topla
+348|Bilge bir hükümdar hazinesini doldurur.
+349|Birlikten kuvvet doğar.
+350|Yıkık bir deniz feneri, resiften daha tehlikelidir. 
+351|Keşif, insan ruhunun özüdür.
+352|Yaratıcılık, sonsuz olasılık demektir.
+353|Sen benim varisimsin ve onları sonsuza dek yenmek için en büyük şansımızsın!
+354|Çok zaman geçti, Krallığı onarmalıyız.
+355|Halkımızı güçlendirmeliyiz.
+357|Genişlemek için araziyi temizlemelisin, ama bu sana paradan fazlasına mal olacak.
+358|Otlatmak, tacını güvenceye almaktır!
+359|Halkını tehlikeden koru.
+360|Kalkanları kenetle ve surları koru.
+361|Savaşta fethetmek için önden gitmelisin\nSancağı Açgözlü geçidine taşı
+362|Bir para ver, sana yol göstereyim
+363|Yelken aç ve başka diyarları keşfet\nTanrıları geri getir, isteklerini yerine getir
+364|Adanın sonunda, Açgözlülerin yıktığı bir tapınak\nOnu yeniden kurmak olacak ilk kutsal işin
+365|Krallığının gücünü genişlet ve geliştir\nSapancılar ve Hoplitler savaşmaya hazır
+366|Yıkık bir tapınak sığınak olmaz
+367|Omphalos kayıp\nkutsal taş geri getirilmeli
+368|Omphalos kayıp\nkutsal taş geri getirilmeli
+369|İlerle ve tanrıların lütfunu kazan\nŞans hep senden yana olsun
+370|Ele geçmez bir yaratık, soyunun sonuncusu\nArtemis için altın bir geyik avla
+371|Bir kafes yap, parıldayan bir tuzak\nBöyle nadir bir yaratığı yakalamak için
+372|Geyiği sahte bir ikiziyle kandır\nŞelalelerde akrabasını bulacaksın
+373|Altın parmaklıklarla tuzak kuruldu\nŞimdi geyiği ağa doğru götür
+374|Avcı yüreğinle değerini kanıtladın\nYelkenleri aç, yola çıkma vakti
+375|Dağın yamacında bir demirhane kuracaksın\nHephaistos'un lütfu için erimiş bir ocak
+376|En sık çalılıkların arasından yol açacaksın\nSancak yukarıda, Açgözlülerin öfkesine karşı
+377|Sağlam aletler, emek ve alın teriyle\nİşçilerin her şeyi hazır edecek
+378|Ufalanan taşlarda kaybolmuş bir usta aleti\nHephaistos'un Çekicini eve getir
+379|Ufalanan taşlarda kaybolmuş bir usta aleti\nHephaistos'un Çekicini eve getir
+380|Hephaistos'un lütfuyla, ateşli bir güç\nYelkenleri aç ve yeni bir rota çiz
+381|Athena'nın görevi, altın bir elma\nBöyle soğuk toprakta yetişemez
+382|Persephone'yi kristal hapsinden kurtar\nBu buzlu örtüye ancak o son verebilir
+383|Persephone bineğinde, diyarı dolaş\nDoğanın eliyle yeni çiftlikler kur
+384|Altın bir elma, parlayan bir ışık\nNe olursa olsun hasadı koru
+385|Altın bir elma, parlayan bir ışık\nNe olursa olsun hasadı koru
+386|Altın ve nadir elmayı hasat et\nEşi benzeri olmayan bir ödül seni bekliyor
+387|Athena'nın lütfu üzerinde parlıyor\nBaşka adaları ara, cesur ve sadık ol
+388|Haberci Hermes, ölülerin rehberi\nÖnündeki yolculukta görevine yardım et
+389|Tüm diyarlarda kayıp ruhları ara\nNe pahasına olursa olsun onları kayığa götür
+390|Artık kayıp olmayan ruhlar için çanlar çalsın\nStyx nehri geçilmeye hazır
+391|Çan çaldı, şimdi yerinde sağlam dur\nİskeleyi sınırsız bir yiğitlikle savun
+392|Parıldayan bir sikke, geçiş ücreti ödenmeli\nRuhları gölgelerin solduğu diyara gönder
+393|Ruhlar güvende, gölgeleri gitti\nHermes'in lütfuyla yoluna devam etmelisin
+394|Görkemli bir Tholos'ta varlığı bilinir\nAthena'nın bilgeliği sana gösterilecek
+395|Göğe doğru bir sancak kaldırıldı\nOrdunu bir savaş naresiyle yönet
+396|Tapınak olmadan görevin bilinmez\nAthena'nın Tholos'unu taş taş yeniden kur
+397|Athena'nın heykeli, düşmanımızdan geri alındı\nTholos'un kutsal alanında parlamalı
+398|Athena'nın heykeli, düşmanımızdan geri alındı\nTholos'un kutsal alanında parlamalı
+399|Doğuya yelken aç, kışın pençesinin sıkı olduğu yere\nDoğayı düzeltmenin bir yolunu bulmalısın
+400|Artemis, vahşi doğanın tanrıçası, gecenin avcısı\nTapınağının ışığını geri getirmek için Açgözlülerle yüzleş
+401|Harap bir tholos bir tanrıçaya layık değil
+402|Artemis, anlatılan hikâyelerin avcısı\nAltın suretini bul ve yerine koy
+403|Artemis, anlatılan hikâyelerin avcısı\nAltın suretini bul ve yerine koy
+404|Yelkenleri aç ve ileri git\nArtemis'in görevi kuzeydeki bir ormanda
+405|Ayağı çabuk tanrı, kutsal haberci\nHermes'i çağırmak için tapınağını yeniden kur
+406|Açgözlülerle yüzleş, fethet ve genişle\nSancağı sağlam bir elle taşı
+407|Mermer güzelliğinde, onarılmış bir Tholos\nAçgözlü sürülerden güvende tutuldu
+408|Çalınan suretini bul, geri getir\nBir kahramanın kararlılığı, izini kaybetme
+409|Çalınan suretini bul, geri getir\nBir kahramanın kararlılığı, izini kaybetme
+410|Kayıp ruhları ara ve öteye yol göster\nHermes buna bir lütufla karşılık verecek
+411|Ateşin tanrısı ve kutsal bir zanaatkâr\nTapınağını geri alarak Hephaistos'a ulaş
+412|Geçit yok oldu, amacın açık\nHephaistos'un tapınağı, korkusuzca yeniden kuruldu
+413|Parlayan altından kutsal bir heykel\nHerkes görsün diye Tholos'a ait
+414|Parlayan altından kutsal bir heykel\nHerkes görsün diye Tholos'a ait
+415|Hephaistos'un sınavı, bir demircinin görevi\nBir yanardağın sıcaklığına, batıya gitmelisin
+416|Kraliyet kahramanı, değerini kanıtladın\nOlimpos Dağı'nda son bir düşman ortaya çıkacak
+417|Kraliyet kahramanı, çağrıya kulak ver\nAçgözlüleri bir kez ve tamamen yen
+418|Destansı boyutta tehlikeli bir düşman\nEn zayıf noktasını bul
+419|Yılan zayıf düştü, savunmasız kaldı\nİşini bitirmek için karşısına dikil
+420|Bir adak hazırla, zekice bir soygun\nAt biçiminde, tahtadan bir kılık
+421|Dört tekerlek ve son bir değerli şey topla\nEn uzak kıyıda parıldıyor
+422|Çanı çal, kuvvetlerini topla\nKurnaz bir plan, bu Truva atı
+423|Olimpos Dağı'nın kapılarından geç\nSon bir sınav seni bekliyor
+424|Artemis geri döndü, görkemli bir ışık\nAvcı gözünü kanıtlama vakti
+425|Tanrıça Athena bilge ve adildir\nDoğuya git, onun güvenini kazanacaksın
+426|Düşenleri topla, Hermes'in sınavı bu\nGörevini tamamlamak için onları kuzeye götür
+427|Bir tapınak onarıldı, tıpkı hikâyelerdeki gibi\nHephaistos'un görevine giden yol açılacak
+428|Bir yaratık yakalandı, onun altın ödülü\nArtemis'in lütfunu al, alevler yükselecek
+429|Yeni bir umutla, öğrenilmiş bir dersle\nBir hediye alındı, lütfu kazanıldı
+430|Hermes'in lütfunu al, artık senin\nDüşmanı dosta çevir, soytarının hilesiyle
+431|Hephaistos memnun, kutsal bir dost\nÇekicini al, yine isabetle vursun
+432|Gün, daha uzun bir geceyle boğuluyor \nTa ki güneş tanrısı ışığını geri alana dek
+433|Laneti bitirmek için tanrıyı geri getir \nGece ile gündüzün dönüşünü iyileştir
+434|Dolgun bir kese için boynuzlu tanrıyı öldür \nYa da lanetten kaçmak için kudretli boğayı koru
+435|Dev boğa senin seçimini bekliyor \nAltın için kanını dök, ya da olduğu yerde koru
+436|Altınınla taş ikizleri yeniden kur \nKadim boğa Bata'yı korumak için
+438|Batık sütunları çamurlu zeminden kaldır \nKanalları yeniden hayatla doldurmak için
+439|İlk taş yükselip toprağı kıpırdatıyor \nAkış başlamadan önce daha fazlası gerek
+440|İki taş yükseldi, bir tane kaldı \nKanallar aksın diye sonuncusunu kaldır
+441|Taştan yapılmış emekleyen bebeği ara \nOnu yüksekteki tahtına yerleştir
+442|İki ayağı üstünde duran heykeli bul \nTamamlamak için onu sütununa eşleştir
+443|Asayla yürüyen figürü ara \nKadim tanrının sütununu mühürlemek için
+444|Eski bilmeceyi elinle çöz \nSfenks'i bu diyara geri getirmek için
+445|Üç çağı ait oldukları yere koy \nBilmecenin şarkısıyla Sfenks'i yükselt
+446|Bilmecelerden çarpık bir canavar uyanır\nKızıl ayın aldığı geceden sağ çık
+447|Karanlığın büyüdüğü yere dön\nçarpık canavar yeniden doğdu
+448|Ayrılmış âşıklar kavuşmayı özlüyor \nTanrıları kaidelerinin olduğu yere geri götür
+449|Tanrı adanın mağarasında esir \nOnu kurtarmak için Açgözlü geçitlerini yen
+450|Karanlık bir mağara geçidi Osiris'i tutuyor \nSavaşı kazanmak için yozlaşmayı ez
+451|İsis'in putu Açgözlülerin bataklığına gömülüyor \nAma onu kurtarmak düşman bir sürüyü uyandıracak
+452|İsis'i Açgözlülerin yozlaştıran pençesinden çek al \nVe yuvanı cüretkâr akıncılara karşı sağlamlaştır
+453|Mağara geçidi kapandı, tanrı özgür\nKehaneti tamamlamak için suretini yerleştir\n
+454|Bata'yı acımasız bir ölümden koruduğun için \nAnubis sana ödül olarak bir lütuf veriyor
+455|Geçmişteki merhametin unutulmadı \nÖdülün için adanın tapınağını ara
+456|Apesh'in karanlık kabuğu sıradan darbelere dayanır \nZırhını mızrağın ve yayınla del
+457|Kaplumbağa tanrı çakalların getirdiğinden korkar \nBoğazını iğnene göstermek için şaha kalkacak
+458|Çakalın öfkesini durdurup savaşı bitirmek için \nAdadaki tüm Açgözlüleri var gücünle temizle
+459|Bulduğun ipuçlarıyla dişleri hizala \nAnahtarı toprağa gömmek için
+460|Kutsal noktalarda sayfaların mührü açılacak \nGömülü gerçekleri ve bulmacaları ortaya çıkarmak için
+461|Taşların yanında Kitap'tan oku\nFısıltılı seslerde gizli ipuçlarını görmek için
+462|Set'in karanlığının yattığı derinliklere cesaretle in\nVe onun iç çekişleri gibi uluyan rüzgârlarla savaş
+463|Kutsal sandığı taşı ve koru \nSonra kaos tanrısını ebedi uykuya kilitle
+464|Anahtar döndü, gölgeler yayıldı\nArtık ölüler krallığında yürüyorsun
+465|Kargaşanın Efendisi için kabı yap\nHayatını hapsedecek taştan bir sandık
+466|Mağara geçidi kapandı, kalıntısı serbest\nKitap'ı tamamlamak için son sayfayı ciltle
+467|Efsanelerin burada dövüldü, kehanetler tamamlandı\nŞimdi tanrı ile ölümlünün buluştuğu uzak kıyılara git
+468|Bu fethedilmiş kıyıda hiçbir sınav kalmadı\nBilinmeyen ufukları ve keşfedilmemiş bilgileri ara
+469|Bu hırpalanmış kıyıda hiçbir görev kalmadı\nAçgözlüleri temizle ya da keşfe çık
+470|Açgözlüler düştü, yozlaşma öldü\nAma bitmemiş son bir görev kaldı
+471|Bu adayı korkunç Açgözlülerden kurtardın\nAma kader seni hâlâ son bir işe çağırıyor
+472|Açgözlülerin tehdidi yıkıldı\nHenüz bilinmeyen yeni adalar aramaya çık
+473|Işığı hapseden camı ara\nIşığı çalmak ve yolu göstermek için
+474|Taştan oyulmuş kayıp sureti bul \nTahtını almak için ışığa susamış
+475|Aynalar ve put yerinde\nŞimdi güneşin burayı aydınlatmasını bekle
+476|Bu devasa canavarın kaderine karar ver \nKorunan bir tanrı mı, yoksa lanetli bir altın ziyafeti mi
+477|Kutsal boğayı korumak için bir sütun dikildi\nTam koruma için ikinci bir taş gerekli
+478|Bata'yı kılıcından koruduğun için \nAnubis kutsal bir yardım bahşediyor
+479|Ceplerin kana bulanmış altınla doluyor \nAma şimdi Anubis'in laneti etkisini gösteriyor
+480|Suretleri gösterdikleri yıllara göre diz \nSabahın erken saatinden akşamın ışıltısına
+481|Bir put temkinli elinde duruyor \nSonrakini planlamadan önce onu yere koy
+482|Bir tanrıyı taşıyorsun ama ikisini taşıyamazsın \nYolculuğu bitirmek için ilkini yere bırak
+483|Kör bir hatayla Bata'yı öldürdüğün için \nÇakalın savaşçıları şimdi uyanıyor
+484|Bata'nın kanı ellerine bulaştı \nAnubis savaşçılarını diyarlara gönderiyor
+485|Bu diyar Açgözlülerden temizlendi \nAnubis'in lütfunu onun elinden al
+486|Dev mekanizma sonunda pes etti \nDuat'ın diyarının ve uçsuz bucaksız gölgelerin kilidi açıldı
+487|Kayıp sayfaları bulmak için dünyayı tara \nNe pahasına olursa olsun Ölüler Kitabı'nı tamamla
+488|Lahdi sağlam bir elle inşa et \nSet'in yozlaşmasını bu diyardan sürmek için
+489|Sancağını taşı. Etkisi bineğine ve kutsal eşyana bağlıdır.
+490|Kutsal eşyalar sancağınla getirdiğin birlikleri değiştirir
+491|Üç binek türü sancağın etkisini farklı şekilde değiştirir
+492|Yaptığın bir binayı ya da savunmayı sökmek için \nBu münzevi ödediğinin bir kısmını geri verir
+493|Ciritçi alanını korumak için nöbet tutar \nGökteki tehditleri ve devlerin dayanağını vurur
+494|Çiftçiler kuraklık sırasında kaktüslerden hasat yapabilir
+495|Gün, daha uzun bir geceyle boğuluyor\n Ta ki güneş tanrısı ışığını geri alana dek
+496|Asayı yükselt, bırak güneş ışığı\nGecenin Açgözlülerini kavursun
+497|Bu kutsal eser alana hükmeder\nKuvvetlerini yeni bir yere taşımak için
+498|Öbür dünyadan dehşet verici bir pençe çağır\nDüşmanlarını yolda durdurmak için
+499|Uyuyanları uyandırmak için bu dirgeni kaldır\nKadim derinliklerden kumdan doğmuş savaşçılar
+500|Tanrısallığı Yansıtmak
+501|Kanın Bedeli
+502|Kutsal Miras
+503|Bolluk Gelgitleri
+504|Yozlaşmış Bir Bilgelik
+505|Kardeş Eşler
+506|Harap Kabuk
+507|Kaosun Sonu
+508|Aşağıdan Gelen Ölüm
+509|Sancağın Efendisi
+510|Firavun Diyarları Yeniden Doğdu
+511|Dünyada gece ile gündüzün dengesini geri getirdin
+512|Bata öldürüldü; Hükümdar para kazandı ama lanetlendi
+513|Bata kurtarıldı; Anubis Hükümdarı Kutsal eşyasıyla kutsadı
+514|Sobek'in adasındaki su yollarını onardın
+515|Açgözlülerin yozlaştırdığı Sfenks'i buldun
+516|Osiris ile İsis'i yeniden kavuşturdun
+517|Apesh'i yendin
+518|Set'i yendin
+519|Bir ağaçtaki Pusucuyu öldürdün ve bir Ciritçiyle uçan bir düşmanı düşürdün
+520|Binek türü ve Kutsal eşyanın tüm kombinasyonlarını kullandın
+521|Tüm Firavun Diyarlarını Açgözlülerden temizledin
+522|Kafatası Adası
+523|Kafatası Adası Açgözlülere aittir. Gelen herkes ormanında can verir!
+524|Veba Adası
+525|“Cehennemde yer kalmadığında ölüler yeryüzünde yürüyecek.”
+526|Korkunç Ada
+527|Fenrir efsanesi yaşıyor ve tek yavruyu korumalısın!
+528|Vegan Adası
+529|Doğa ana intikamını almadan bu etsiz cehennemden kaçmaya çalış.
+530|Yeniden İnşa Adası
+531|Tamamen harap olmuş bir adayı yeniden kur, yani gerçekten berbat durumda, bi zahmet temizle şunu.
+532|Para İstifçisi
+533|Hazineyi doldur, ama servetini korumayı unutma
+534|Ticaret Yolları
+535|Çok eskiden iki büyük Krallık gelişip serpildi. Öyle eskiden yapılmış büyük bir köprüyle bağlıydılar ki tarihi unutuldu. Köprü yıkıldığında bu kardeş Krallıklar da yıkıldı.
+536|Kayıp Adalar
+537|Kayıp Adalar efsanesi, her gece yarısı keşfedilecek yeni diyarlardan söz eder.\nYeni Ada: <color=#e82b8eff>{0}</color>
+538|Hükümdar Yıldönümü
+539|Bu şenlikli macerada Kingdom'ın doğum gününü kutla!
+540|Taşta uyuyan altını ara, kadim bir düşmana parlak bir hediye dövmek için.
+541|Bahar Fermanı
+542|Baharın gelişini kutla ve büyük şenlik ateşini yak!
+543|Sepetini Baharın parlak nişanlarıyla doldur ve tüylü dostunun karanlık lanetini kır.
+544|Meydan Okuma Başarısız
+545|Meydan Okuma Tamamlandı
+546|Mevcut Rütbe
+547|En İyi Rütbe
+548|Meydan Okuma Rütbesi Yükseldi
+549|Meydan Okuma Bitti
+550|Meydan Okuma Menüsü
+551|@EN
+552|@EN
+553|Sana bronz tacı bahşediyorum
+554|Gümüş taç süregelen başarını temsil eder
+555|Bu altın taç zaferinin simgesidir
+556|Yaratılışın lanetli tacını keşfettin
+557|Lütfen Bekle
+558|Geri gel
+559|Dur!
+560|Al bunu
+561|Rütbe Yok
+562|Bronz
+563|Gümüş
+564|Altın
+565|Lanetli
+566|Kayıp taç
+567|Kayıp Köpek
+568|{0} Geçit Yok Et
+569|{0} Mağara Yok Et
+570|{0} Diyara Seyahat Et
+571|{0} Gün Hayatta Kal
+572|Bir Geçit Yok Et
+573|İki Açgözlü Mağara Geçidini de bir gün içinde çökert
+574|{0} enfekte vatandaşı yen
+575|Kurt Saldırısıyla {0} Açgözlüyü yen.
+576|10 günden kısa sürede sonraki Diyara git
+577|BU TACI SADECE EN CESUR HÜKÜMDARLAR BULACAK!
+578|BU TACI SADECE KARARLI HÜKÜMDARLAR BULACAK!
+579|BU TACI SADECE VAHŞİ HÜKÜMDARLAR BULACAK!
+580|Açgözlülerin canlı geçitlerinden birini yok et
+581|Kalan canlı Açgözlü geçidini yok et
+582|Tüm Açgözlü geçitlerini yok et
+583|SADECE DAHİ PLANCI HÜKÜMDARLAR İÇİN!
+584|BU TACI SADECE DAHİ PLANCI HÜKÜMDARLAR BULACAK!
+585|Beş silahtar veya şövalye birliğine saldırı emri ver
+586|Bir deniz feneri inşa et
+587|Bir deniz fenerini Demire yükselt
+588|SADECE DAHİ PLANCI VE TEREDDÜTSÜZ HÜKÜMDARLAR İÇİN!
+589|Her oyuncu Zaman Heykeline beş haraç ödemeli.
+590|Her oyuncu iki kalkan ve iki kılıç için ödeme yapmalı.
+591|Her oyuncu üç birliği sancak hücumuna göndermeli
+592|SADECE CESUR VE TEDBİRLİ HÜKÜMDARLAR İÇİN!
+593|10 Gece hayatta kalın ve her biriniz iki ahşap suru geliştirin
+594|20 Gece hayatta kalın ve her biriniz iki taş suru geliştirin
+595|40 Gece hayatta kalın ve her biriniz dört suru Demire yükseltin.
+596|SADECE KARARLI VE ZARARSIZ HÜKÜMDARLAR İÇİN!
+597|İki diyara gidin ve her biriniz en az on gemi parçası için ödeme yapın
+598|Dolu bir gemiyle beş diyara gidin ve her biriniz en az 20 gemi parçası için ödeme yapın
+599|Dolu bir gemiyle on diyara gidin ve her biriniz 30 gemi parçası için ödeme yapın
+600|SADECE VAHŞİ VE LOJİSTİK HÜKÜMDARLAR İÇİN!
+601|Sorgusuz takip eder. İhanet etme.
+602|CESURSUN, AMA BİZ NE YAPTIK?!
+603|KARARLISIN, AMA FAZLA MI İLERİ GİTTİK?!
+604|VAHŞİSİN, AMA BU MÜMKÜN MÜ OLMALIYDI?!
+606|GİRDİĞİN VERİLER GEÇERSİZ. LÜTFEN BOŞ ALANLARI DOLDUR
+607|GİRDİĞİN VERİLER GEÇERSİZ. LÜTFEN ŞİFRELERİN EŞLEŞTİĞİNİ KONTROL ET
+608|GİRDİĞİN VERİLER GEÇERSİZ. LÜTFEN BOŞ ALANLARI DOLDUR
+609|HESABININ DOĞRULANMASI GEREKİYOR. LÜTFEN GELEN KUTUNU KONTROL EDİP GİRİŞ YAPMADAN ÖNCE HESABI DOĞRULA
+610|KULLANICI ADI/E-POSTA VEYA ŞİFRE YANLIŞ. LÜTFEN TEKRAR DENE
+611|KULLANICI ADININ 3 İLE 20 KARAKTER ARASINDA OLDUĞUNDAN VE GEÇERSİZ KARAKTER İÇERMEDİĞİNDEN EMİN OL
+612|GİRDİĞİN KULLANICI ADI ZATEN KAYITLI
+613|GİRDİĞİN E-POSTA ADRESİ GEÇERSİZ
+614|GİRDİĞİN E-POSTA ADRESİ ZATEN KAYITLI
+615|ŞİFRENİN 6 İLE 20 KARAKTER ARASINDA OLDUĞUNDAN EMİN OL
+616|LÜTFEN İNTERNET BAĞLANTINI KONTROL EDİP TEKRAR DENE
+617|PLATFORMLAR ARASI KAYITLAR AÇIK
+618|PLATFORMLAR ARASI KAYITLAR KAPALI
+619|SON DEĞİŞİKLİK:
+620|DAHA YENİ
+621|DAHA ESKİ
+622|DEVAM ETMEK İÇİN DOKUN
+623|GEÇERSİZ E-POSTA ADRESİ
+624|HESAP KARA LİSTEDE
+625|HESAP BULUNAMADI
+626|HESAP YASAKLANDI
+627|HESAP SİLİNDİ
+628|Hesabın PlayFab'e bağlı değil. Lütfen önce giriş yap veya bir hesap oluştur
+629|BU OYUN İÇİN TÜM PLAYFAB HİZMETLERİ DEVRE DIŞI BIRAKILDI
+630|İSTEK GEÇERSİZ BİR BİÇİMDE YAPILDI
+631|İSTEĞİN İÇERİĞİ GEÇERSİZ
+632|GÖNDERDİĞİN İSTEK GEÇERSİZ
+633|İSTEKTEKİ OYUN KİMLİKLERİ UYUŞMUYOR
+634|KİMLİK DOĞRULAMA GEREKLİ, LÜTFEN GİRİŞ YAP
+635|KİMLİK BİLGİLERİ HATALI
+636|İSTEK DEVRE DIŞI
+637|PROFİL MEVCUT DEĞİL, LÜTFEN GİRDİĞİN BİLGİLERİ KONTROL ET
+638|BU OYUN PLAYFAB'DEN SİLİNDİ VE ARTIK KULLANILAMAZ
+639|SÜRE SINIRI İÇİNDEKİ EN FAZLA İSTEK SAYISI AŞILDI
+640|SÜRE SINIRI İÇİNDEKİ EN FAZLA İSTEK SAYISI AŞILDI
+641|ÇOK FAZLA İSTEK GÖNDERDİN
+642|ÇOK FAZLA İSTEK GÖNDERDİN
+643|PLAYFAB GEÇİCİ BİR SORUN YAŞIYOR OLABİLİR
+644|İSTEĞİN URL'Sİ BU OYUN İÇİN GEÇERLİ DEĞİL
+645|BU İŞLEM HİZMETİN BELİRLENEN SINIRI AŞMASINA NEDEN OLACAK
+646|PLAYFAB GEÇİCİ BİR SORUN YAŞIYOR OLABİLİR
+647|Bağlamaya çalıştığın hesap zaten başka bir Playfab hesabı tarafından alınmış.
+648|KÜFÜRLÜ İFADELERE İZİN VERİLMEZ
+649|DİĞER CİHAZLARDA DAHA KOLAY GİRİŞ İÇİN HESABINI BAĞLA
+650|Bağlantıyı Kes
+651|Hesap Bağlantısını Kaldır
+652|Bu hesabın bağlantısını kaldırmak istediğinden emin misin?
+653|Bu hesabın bağlantısını kaldırmak istediğinden emin misin? 90 gün sonra bu Playfab hesabını PSN'e yeniden bağlamak mümkün olmayacak
+654|KINGDOM HESABI
+655|HESABINI BAĞLAMAK İSTEDİĞİNDEN EMİN MİSİN?
+656|KRALLIĞINI CİHAZLAR VE PLATFORMLAR ARASINDA TAŞIMANIN TADINI ÇIKARMADAN ÖNCE, AVRUPA BİRLİĞİ'NİN YAŞLILARININ KOYDUĞU KURALLARA GÖRE GİZLİLİK POLİTİKAMIZI OKUYUP KABUL ETMELİSİN
+657|BU İŞLEMİ YAPMAK İÇİN LÜTFEN GAME CENTER'A GİRİŞ YAP
+658|BİRDEN FAZLA PLAYFAB GİRİŞİ ALGILANDI. KAYIT BOZULMASI RİSKİ NEDENİYLE BU OTURUM SONLANDIRILDI. PLAYFAB HİZMETLERİNİ KULLANMAK İÇİN LÜTFEN BU CİHAZDA TEKRAR GİRİŞ YAP
+659|HESABI BAĞLA
+660|hesap:
+662|Bu oyun için hizmet devre dışı bırakıldı veya hesabın yasaklandı. Lütfen daha sonra tekrar dene ya da destekle iletişime geç.
+663|Bağlamaya çalıştığın hesap zaten başka bir Playfab hesabı tarafından alınmış.
+664|Giriş yaparken bir sorun oluştu, lütfen daha sonra tekrar dene…
+665|Steam hesabın başka bir profile bağlı ya da Steam istemcisi çevrimdışı.
+666|Davet edilecek arkadaşı seç
+667|Davetin ulaşmasının bir dakika kadar sürebileceğini unutma
+668|Davet Gönderiliyor ...
+669|Davet gönderildi
+670|Başarısız
+671|İnternete bağlı olduğundan ve PlayFab'e giriş yaptığından emin ol
+672|Kullanıcı adıyla arkadaş ekle
+673|Arkadaşlık daveti gönderildi
+674|Arkadaş başarıyla eklendi
+675|Arkadaş eklenemedi
+676|Oyuncu bulunamadı
+677|Oyuncu zaten ekli
+678|Davet alındı
+679|Daveti görmek için menüyü aç
+680|Arkadaş Silinsin mi?
+681|Arkadaşlık isteği
+682|En iyi çevrimiçi oyun deneyimi için wifi üzerinden oynamanı öneririz
+683|Çok Oyunculu Beta
+684|PlayFab Party yenileniyor …
+685|Çevrimdışı
+686|Müsait
+687|Müsait Değil
+688|GİRİŞ
+689|ATLA
+690|YENİDEN GÖNDER
+691|KURTAR
+692|KAYDOL
+693|ÇIKIŞ YAP
+694|KABUL ET
+695|REDDET
+696|İNDİR
+697|YÜKLE
+698|HESAP
+699|DAVET ET
+700|EKLE
+701|KALDIR
+702|YENİLE
+703|KAPAT
+704|ENGELLE
+705|KINGDOM'A HOŞ GELDİN
+706|KINGDOM TWO CROWNS ARTIK PLATFORMLAR ARASI KAYITLARI DESTEKLİYOR! HÜKÜMDARININ YOLUNU BULMASI İÇİN BİR HESAP OLUŞTUR.
+707|SADECE YEREL OYUN İÇİN BU ADIMI ATLA
+708|KULLANICI ADI / E-POSTA ADRESİ:
+709|ŞİFRE:
+710|ŞU ANDA GİRİŞ YAPMIŞ DURUMDASIN
+711|PLATFORMLAR ARASI KAYIT VE PLATFORMLAR ARASI OYUN AÇIK
+712|SADECE YEREL OYUN İÇİN ÇIKIŞ YAP
+713|MEVCUT KULLANICI ADI:
+714|KULLANICI ADI:
+715|E-POSTA ADRESİ:
+716|ŞİFRE:
+717|ŞİFREYİ ONAYLA:
+718|BULUT EŞİTLEME ÇAKIŞMASI!
+719|YEREL DOSYALARIN BULUTTAKİLERLE ÇAKIŞIYOR
+720|HANGİ DOSYALARI KULLANMAK İSTERSİN?
+721|BULUT DOSYALARI:
+722|YEREL DOSYALAR:
+723|YEREL KAYIT VERİSİ ÇAKIŞMASI!
+724|Kayıt verin oyunun daha yeni bir sürümüne ait. Devam etmek için çıkıp oyunu en son sürüme güncelle (önerilir) ya da tüm kayıt verilerini sil.
+725|Çözmek için aşağıdan bir seçenek seç:
+726|Oyundan çık ve en son sürüme güncelle (Önerilir)
+727|Yerel kayıt verini sil ve yeni bir sefere başla
+728|Buluttaki kayıt verisi oyunun daha yeni bir sürümüne ait. Bu kayıt verisini indirmek büyük olasılıkla uyumluluk sorunlarına yol açar ve tüm kayıt verilerini bozar.
+729|Yerel kayıt verini yükle ve buluttaki kayıt verisinin üzerine yaz
+730|Playfab oturumunu kapat ve yerel kayıt verisiyle devam et
+731|Yerel kayıt verin oyunun daha yeni bir sürümüne ait.
+732|Uyarı: kayıt verilerini silmek kaydedilmiş tüm Seferleri ve Meydan Okuma Adalarını kaldırır!
+733|KAYDEDİLİRKEN CİHAZI KAPATMA VEYA OYUNDAN ÇIKMA!
+734|KAYDEDİLİRKEN PLAYSTATION®4 SİSTEMİNİ KAPATMA VEYA OYUNDAN ÇIKMA!
